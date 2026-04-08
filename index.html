@@ -1,1 +1,350 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yacu Gastrifin | Landing de conversión</title>
+  <meta name="description" content="Yacu Gastrifin: landing optimizada para captar consultas por WhatsApp y formularios con enfoque responsable de bienestar digestivo." />
+  <meta property="og:title" content="Yacu Gastrifin | Bienestar digestivo con muña peruana" />
+  <meta property="og:description" content="Propuesta natural con muña peruana y atención directa por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root, [data-theme="light"] {
+      --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+      --text-sm: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+      --text-base: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      --text-lg: clamp(1.125rem, 1rem + 0.75vw, 1.5rem);
+      --text-xl: clamp(1.5rem, 1.2rem + 1.25vw, 2.25rem);
+      --text-2xl: clamp(2rem, 1.2rem + 2.5vw, 3.5rem);
+      --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem; --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem; --space-12: 3rem; --space-16: 4rem; --space-20: 5rem;
+      --radius-sm: 0.375rem; --radius-md: 0.75rem; --radius-lg: 1rem; --radius-xl: 1.5rem; --radius-full: 9999px;
+      --color-bg: #f7f6f2; --color-surface: #fbfbf9; --color-surface-2: #f1eee9; --color-border: #d8d2c8;
+      --color-text: #28251d; --color-text-muted: #67645f; --color-text-faint: #8b8882;
+      --color-primary: #0f6f67; --color-primary-hover: #0b5751; --color-primary-soft: #d7ece8;
+      --color-accent: #4e8a2c; --color-warning: #8e4a1f; --color-success: #356c2b;
+      --shadow-sm: 0 2px 10px rgba(30, 27, 20, 0.06); --shadow-md: 0 12px 28px rgba(30, 27, 20, 0.12); --shadow-lg: 0 24px 50px rgba(30, 27, 20, 0.18);
+      --font-display: 'Instrument Serif', Georgia, serif; --font-body: 'Work Sans', system-ui, sans-serif;
+      --content: 1160px;
+    }
+    [data-theme="dark"] {
+      --color-bg: #171614; --color-surface: #1f1d1a; --color-surface-2: #26231f; --color-border: #3c3832;
+      --color-text: #ece8df; --color-text-muted: #c7c0b2; --color-text-faint: #9c968d;
+      --color-primary: #58a49c; --color-primary-hover: #6bb2ab; --color-primary-soft: #243633;
+      --color-accent: #8dc56a; --color-warning: #da9b6d; --color-success: #9bc77d;
+      --shadow-sm: 0 2px 10px rgba(0,0,0,.22); --shadow-md: 0 12px 28px rgba(0,0,0,.36); --shadow-lg: 0 24px 50px rgba(0,0,0,.45);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: var(--font-body); font-size: var(--text-base); line-height: 1.6; color: var(--color-text); background: radial-gradient(circle at top left, rgba(79,152,163,.11), transparent 30%), var(--color-bg); }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; }
+    .skip-link { position: absolute; left: -999px; top: auto; }
+    .skip-link:focus { left: var(--space-4); top: var(--space-4); background: var(--color-primary); color: #fff; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); z-index: 999; }
+    .container { width: min(calc(100% - 2rem), var(--content)); margin-inline: auto; }
+    .site-header { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--color-bg) 84%, transparent); border-bottom: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); }
+    .header-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: 0.9rem 0; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; font-weight: 700; }
+    .logo { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: linear-gradient(145deg, var(--color-primary), #80b761); color: white; box-shadow: var(--shadow-sm); }
+    .logo svg { width: 24px; height: 24px; }
+    .header-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .theme-toggle, .btn { min-height: 44px; }
+    .theme-toggle { width: 44px; border: 1px solid color-mix(in srgb, var(--color-text) 14%, transparent); background: var(--color-surface); color: var(--color-text); border-radius: 999px; cursor: pointer; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.9rem 1.15rem; border-radius: 999px; border: 1px solid transparent; font-size: var(--text-sm); font-weight: 700; cursor: pointer; transition: .2s ease; }
+    .btn-primary { background: var(--color-primary); color: #fff; box-shadow: var(--shadow-md); }
+    .btn-primary:hover { background: var(--color-primary-hover); transform: translateY(-1px); }
+    .btn-secondary { background: var(--color-surface); border-color: color-mix(in srgb, var(--color-text) 14%, transparent); }
+    .btn-whatsapp { background: #128c7e; color: #fff; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.85rem; border-radius: 999px; background: var(--color-primary-soft); color: var(--color-primary); font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+    .hero { padding: clamp(3rem, 8vw, 6rem) 0 var(--space-12); }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+    h1, h2, h3 { font-family: var(--font-display); line-height: 1.05; margin: 0; }
+    h1 { font-size: clamp(2.6rem, 5.2vw, 5.2rem); letter-spacing: -0.04em; max-width: 10ch; }
+    h2 { font-size: var(--text-2xl); margin-bottom: var(--space-4); }
+    h3 { font-size: var(--text-xl); }
+    .lead { font-size: var(--text-lg); color: var(--color-text-muted); max-width: 58ch; }
+    .hero-copy { display: grid; gap: var(--space-5); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .proof-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-4); }
+    .proof { padding: 1rem; background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+    .proof strong { display: block; font-size: 1.35rem; }
+    .hero-card { position: relative; border-radius: 32px; overflow: hidden; background: linear-gradient(180deg, color-mix(in srgb, var(--color-primary-soft) 85%, var(--color-surface)), var(--color-surface)); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-lg); }
+    .hero-media { aspect-ratio: 4 / 5; display: grid; place-items: center; padding: clamp(1rem, 4vw, 2rem); }
+    .hero-media img { width: min(100%, 430px); filter: drop-shadow(0 20px 40px rgba(0,0,0,.15)); border-radius: 24px; }
+    .floating-card { position: absolute; right: 1rem; bottom: 1rem; max-width: 290px; padding: 1rem; background: color-mix(in srgb, var(--color-surface) 88%, transparent); backdrop-filter: blur(12px); border-radius: 24px; border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-md); }
+    section { padding: clamp(3.2rem, 8vw, 6rem) 0; }
+    .section-head { display: grid; gap: 0.75rem; margin-bottom: 2rem; max-width: 65ch; }
+    .muted { color: var(--color-text-muted); }
+    .grid-3, .grid-4, .steps-grid, .metrics { display: grid; gap: 1rem; }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .card { padding: 1.25rem; border-radius: 24px; background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-sm); }
+    .card p { margin: .55rem 0 0; color: var(--color-text-muted); }
+    .icon { width: 2.75rem; height: 2.75rem; border-radius: 16px; background: var(--color-primary-soft); color: var(--color-primary); display: grid; place-items: center; font-weight: 800; }
+    .split { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 1.25rem; align-items: stretch; }
+    .list-clean { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.85rem; }
+    .list-clean li { display: grid; grid-template-columns: 28px 1fr; gap: 0.75rem; align-items: start; }
+    .check { width: 28px; height: 28px; border-radius: 999px; background: color-mix(in srgb, var(--color-accent) 18%, transparent); color: var(--color-success); display: grid; place-items: center; font-weight: 800; }
+    .highlight { background: linear-gradient(180deg, color-mix(in srgb, var(--color-primary-soft) 55%, var(--color-surface)), var(--color-surface)); }
+    .pricing-box { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; padding: 1.4rem; border-radius: 26px; background: linear-gradient(145deg, var(--color-primary), #2c8e62); color: #fff; box-shadow: var(--shadow-lg); }
+    .pricing-box p, .pricing-box small { color: rgba(255,255,255,.85); }
+    .faq details { padding: 1rem 1.1rem; border-radius: 18px; background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); }
+    .faq details + details { margin-top: .75rem; }
+    .faq summary { cursor: pointer; font-weight: 700; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq p { margin: .75rem 0 0; color: var(--color-text-muted); }
+    .form-shell { display: grid; gap: 1rem; padding: clamp(1rem, 2vw, 1.5rem); border-radius: 28px; background: var(--color-surface); border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); box-shadow: var(--shadow-md); }
+    .field { display: grid; gap: 0.45rem; }
+    label { font-size: var(--text-sm); font-weight: 700; }
+    input, textarea { width: 100%; padding: 0.95rem 1rem; border-radius: 16px; border: 1px solid color-mix(in srgb, var(--color-text) 14%, transparent); background: var(--color-bg); color: var(--color-text); }
+    textarea { min-height: 140px; resize: vertical; }
+    input:focus, textarea:focus { outline: 2px solid color-mix(in srgb, var(--color-primary) 55%, transparent); outline-offset: 2px; }
+    .sticky-wa { position: fixed; right: 16px; bottom: 16px; z-index: 60; }
+    .sticky-wa a { display: inline-flex; align-items: center; justify-content: center; min-width: 56px; min-height: 56px; border-radius: 999px; background: #25d366; color: white; box-shadow: var(--shadow-lg); }
+    .metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .metric { padding: 1rem; background: var(--color-surface); border-radius: 22px; border: 1px solid color-mix(in srgb, var(--color-text) 10%, transparent); }
+    .metric strong { display: block; font-size: 1.55rem; }
+    .footer { padding: 2rem 0 4.5rem; color: var(--color-text-muted); }
+    .small { font-size: var(--text-sm); }
+    @media (max-width: 980px) {
+      .hero-grid, .split { grid-template-columns: 1fr; }
+      .proof-row, .grid-3, .grid-4, .metrics { grid-template-columns: 1fr 1fr; }
+      h1 { max-width: 12ch; }
+      .floating-card { position: static; margin: 0 1rem 1rem auto; }
+    }
+    @media (max-width: 680px) {
+      .header-row { align-items: flex-start; flex-direction: column; }
+      .header-actions { width: 100%; justify-content: space-between; }
+      .proof-row, .grid-3, .grid-4, .metrics { grid-template-columns: 1fr; }
+      .cta-row .btn { width: 100%; }
+      .pricing-box { grid-template-columns: 1fr; }
+      .hero { padding-top: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Yacu Gastrifin">
+        <span class="logo" aria-hidden="true">Y</span>
+        <span>Yacu Gastrifin</span>
+      </a>
+      <div class="header-actions">
+        <button class="theme-toggle" data-theme-toggle aria-label="Cambiar tema">◐</button>
+        <a class="btn btn-secondary" href="#faq">Preguntas frecuentes</a>
+        <a class="btn btn-primary" href="#contacto">Solicitar información</a>
+      </div>
+    </div>
+  </header>
 
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Landing optimizada para conversión</span>
+          <h1>Muña peruana para una rutina de bienestar digestivo.</h1>
+          <p class="lead">Modelo de relanzamiento con mensaje responsable, captura por WhatsApp y formulario corto, diseñado para reducir fricción y elevar consultas calificadas.</p>
+          <div class="cta-row">
+            <a class="btn btn-whatsapp" href="https://wa.me/51915381926?text=Hola%2C%20vi%20Yacu%20Gastrifin%20y%20quiero%20informaci%C3%B3n%20sobre%20el%20producto%2C%20presentaci%C3%B3n%20y%20compra." target="_blank" rel="noopener noreferrer">Hablar por WhatsApp</a>
+            <a class="btn btn-secondary" href="#como-funciona">Ver cómo funciona</a>
+          </div>
+          <p class="small muted">Este producto se presenta con fines comerciales e informativos. No reemplaza diagnóstico, tratamiento ni supervisión médica profesional.</p>
+          <div class="proof-row">
+            <div class="proof"><strong>CTA dual</strong><span>WhatsApp + formulario para captar distintos perfiles.</span></div>
+            <div class="proof"><strong>Móvil primero</strong><span>Jerarquía visual y botones amplios para tráfico desde celular.</span></div>
+            <div class="proof"><strong>Baja fricción</strong><span>Mensaje claro, objeciones resueltas y formulario corto.</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-media">
+            <img src="./assets/producto-yacu.jpg" alt="Frasco del producto Yacu Gastrifin" width="800" height="1000" loading="eager" />
+          </div>
+          <div class="floating-card">
+            <strong>Qué mejora este diseño</strong>
+            <p class="small">Promesa prudente, CTA visible, lectura escaneable, FAQ antes del cierre y enfoque de confianza para campañas de búsqueda.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Arquitectura de conversión</span>
+          <h2>La página responde rápido a tres preguntas clave.</h2>
+          <p class="muted">Qué es, por qué confiar y qué hacer ahora. Esa secuencia reduce rebote y evita que el usuario tenga que adivinar el siguiente paso.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card"><div class="icon">1</div><h3>Qué es</h3><p>Una propuesta natural con muña peruana presentada de forma clara y sin claims clínicos agresivos.</p></article>
+          <article class="card"><div class="icon">2</div><h3>Por qué confiar</h3><p>Explica origen, forma de atención, política de comunicación responsable y resolución de dudas frecuentes.</p></article>
+          <article class="card"><div class="icon">3</div><h3>Qué hacer</h3><p>Conecta al usuario con WhatsApp o formulario en menos de dos toques desde cualquier sección.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlight" id="como-funciona">
+      <div class="container split">
+        <div class="card">
+          <span class="eyebrow">Mensaje sugerido</span>
+          <h2>Posicionamiento recomendado</h2>
+          <p class="muted">Yacu Gastrifin debe venderse como acompañamiento de bienestar digestivo y origen peruano, no como cura. El foco comercial es claridad, cercanía y decisión rápida.</p>
+          <ul class="list-clean" style="margin-top:1rem;">
+            <li><span class="check">✓</span><span><strong>Habla de bienestar:</strong> rutina, cuidado, origen natural, atención directa.</span></li>
+            <li><span class="check">✓</span><span><strong>Evita promesas:</strong> no usar “cura”, “elimina”, “tratamiento garantizado” o tiempos exactos.</span></li>
+            <li><span class="check">✓</span><span><strong>Da siguiente paso:</strong> una sola acción principal por bloque.</span></li>
+          </ul>
+        </div>
+        <div class="form-shell" id="contacto">
+          <span class="eyebrow">Lead form</span>
+          <h2>Solicita información</h2>
+          <p class="muted">Formulario reducido para bajar fricción y derivar rápido a venta asistida.</p>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" />
+          </div>
+          <div class="field">
+            <label for="celular">Celular o WhatsApp</label>
+            <input id="celular" name="celular" type="tel" placeholder="Tu número" />
+          </div>
+          <div class="field">
+            <label for="consulta">Consulta</label>
+            <textarea id="consulta" name="consulta" placeholder="Quiero información sobre el producto, forma de compra y atención."></textarea>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-primary" type="button" id="formLeadBtn">Enviar consulta</button>
+            <a class="btn btn-secondary" href="https://wa.me/51915381926?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Yacu%20Gastrifin." target="_blank" rel="noopener noreferrer">Ir a WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Beneficios de UX/UI</span>
+          <h2>Elementos diseñados para convertir mejor.</h2>
+          <p class="muted">La idea no es solo verse bien: cada bloque reduce una objeción concreta antes del contacto.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card"><h3>Hero claro</h3><p>Título directo, subtítulo corto y CTA primario visible antes del primer scroll.</p></article>
+          <article class="card"><h3>Prueba y contexto</h3><p>Micropruebas de confianza arriba para sostener la atención de tráfico frío.</p></article>
+          <article class="card"><h3>Escaneabilidad</h3><p>Bloques cortos, contraste alto y lectura cómoda para móvil.</p></article>
+          <article class="card"><h3>Doble captura</h3><p>WhatsApp para intención inmediata y formulario para usuarios más analíticos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Flujo de confianza</span>
+          <h2>Qué debe leer el usuario antes de darte su contacto.</h2>
+        </div>
+        <div class="steps-grid grid-3">
+          <article class="card"><div class="icon">A</div><h3>Origen y propuesta</h3><p>Explica el producto de forma simple: muña peruana, atención humana, compra guiada.</p></article>
+          <article class="card"><div class="icon">B</div><h3>Uso general</h3><p>Invita a consultar por WhatsApp para conocer la presentación y orientación comercial.</p></article>
+          <article class="card"><div class="icon">C</div><h3>Cierre sin fricción</h3><p>Repite la acción principal con un copy fácil: “Quiero información por WhatsApp”.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container split">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Oferta comercial</span>
+            <h2>Bloque de cierre recomendado</h2>
+            <p class="muted">Puedes cambiar el precio luego, pero la estructura debe mantenerse para anclar valor y acción.</p>
+          </div>
+          <div class="pricing-box">
+            <div>
+              <h3>Solicita atención personalizada</h3>
+              <p>Recibe información de presentación, forma de compra y orientación comercial por WhatsApp.</p>
+              <small>Ideal como cierre de anuncio Search o tráfico directo desde redes.</small>
+            </div>
+            <a class="btn btn-secondary" href="https://wa.me/51915381926?text=Hola%2C%20quiero%20comprar%20o%20recibir%20informaci%C3%B3n%20de%20Yacu%20Gastrifin." target="_blank" rel="noopener noreferrer">Escribir ahora</a>
+          </div>
+        </div>
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Indicadores</span>
+            <h2>Qué medir desde el primer día</h2>
+            <p class="muted">Estos son los eventos mínimos para saber si la landing funciona antes de escalar pauta.</p>
+          </div>
+          <div class="metrics">
+            <div class="metric"><strong>CTR</strong><span class="muted">Del anuncio a la landing</span></div>
+            <div class="metric"><strong>Scroll 75%</strong><span class="muted">Interés real en contenido</span></div>
+            <div class="metric"><strong>Click WA</strong><span class="muted">Intención alta</span></div>
+            <div class="metric"><strong>Lead enviado</strong><span class="muted">Conversión principal</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container split">
+        <div class="section-head">
+          <span class="eyebrow">Objeciones frecuentes</span>
+          <h2>Preguntas que ayudan a cerrar mejor.</h2>
+          <p class="muted">El FAQ cumple doble función: baja ansiedad y filtra expectativas incorrectas antes del contacto.</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>¿Es un medicamento?</summary>
+            <p>No. Esta landing presenta el producto con un enfoque comercial e informativo, no como sustituto de atención médica.</p>
+          </details>
+          <details>
+            <summary>¿Promete curar la gastritis?</summary>
+            <p>No. La comunicación está diseñada para hablar de bienestar digestivo y uso responsable, sin promesas clínicas.</p>
+          </details>
+          <details>
+            <summary>¿Cómo compro?</summary>
+            <p>Puedes escribir por WhatsApp o dejar tus datos en el formulario para recibir atención rápida.</p>
+          </details>
+          <details>
+            <summary>¿Qué hago si tengo síntomas persistentes?</summary>
+            <p>Debes consultar a un profesional de salud si presentas dolor intenso, sangrado, vómitos, pérdida de peso o malestar continuo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Yacu Gastrifin. Landing orientada a campañas de conversión con enfoque responsable y experiencia móvil primero.</p>
+      <p class="small">La información de este sitio es comercial e informativa. No reemplaza evaluación, diagnóstico ni tratamiento médico profesional.</p>
+    </div>
+  </footer>
+
+  <div class="sticky-wa">
+    <a href="https://wa.me/51915381926?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Yacu%20Gastrifin%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="Abrir WhatsApp">WA</a>
+  </div>
+
+  <script>
+    (function(){
+      const root = document.documentElement;
+      const toggle = document.querySelector('[data-theme-toggle]');
+      let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      root.setAttribute('data-theme', theme);
+      toggle?.addEventListener('click', () => {
+        theme = theme === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', theme);
+      });
+      const formBtn = document.getElementById('formLeadBtn');
+      formBtn?.addEventListener('click', () => {
+        const nombre = encodeURIComponent(document.getElementById('nombre').value || '');
+        const celular = encodeURIComponent(document.getElementById('celular').value || '');
+        const consulta = encodeURIComponent(document.getElementById('consulta').value || '');
+        const base = 'Hola, quiero información sobre Yacu Gastrifin.';
+        const msg = `${base}%0A%0ANombre: ${nombre}%0ACelular: ${celular}%0AConsulta: ${consulta}`;
+        window.open(`https://wa.me/51915381926?text=${msg}`, '_blank', 'noopener');
+      });
+    })();
+  </script>
+</body>
+</html>
